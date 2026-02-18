@@ -67,6 +67,7 @@
             <groupId>org.rocksdb</groupId>
             <artifactId>rocksdbjni</artifactId>
             <version>10.2.1</version>
+            <scope>runtime</scope>
         </dependency>
     </dependencies>
 
